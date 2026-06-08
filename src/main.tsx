@@ -16,8 +16,8 @@ interface MakerDetail {
 const MAKERS_DATABASE: Record<string, MakerDetail> = {
   jiwu: {
     title: "도예가 김지우",
-    badge: "Ceramics",
-    subtitle: "Jeju Earth & Unfinished Coasts",
+    badge: "도예",
+    subtitle: "제주의 흙과 미완의 해안선",
     imageUrl: "https://lh3.googleusercontent.com/aida-public/AB6AXuDke_eHfiR7r45m8Vfi1D9_RhRck7Niaa9aYs0fZaQ_wMA_eMAOwBnSVJqZoWTyL7YXQxEYrq05gHOB6ZqCZZRRq64jWDxk7-2rFCr_-V2_vCU0_ensbBYU6DIasOjbBVzAp2XOrIT-y89XZ-UAAVr1E9dngmK0pWol16gsi0Xj3Wg1WhEC3Zzuu7ZjvWFK-qNJEQ695zjK0mxz3oU-oGveHk-NT0Kt8BAeR1LDFf77dqmgNy45E55RPXzQ0T1g8vz-oupbg_apdPsT",
     quote: "흙은 인간의 거짓말을 영리하게 간파합니다. 진심으로 누르고 달래지 않으면 가마 속에서 스스로의 욕망을 고스란히 털어내 부서지죠.",
     paragraphs: [
@@ -28,8 +28,8 @@ const MAKERS_DATABASE: Record<string, MakerDetail> = {
   },
   hyun: {
     title: "목공예가 이현",
-    badge: "Woodwork",
-    subtitle: "Reclaimed Timber & Meditative Grain",
+    badge: "목공예",
+    subtitle: "고재 원목과 명상적인 나뭇결",
     imageUrl: "https://lh3.googleusercontent.com/aida-public/AB6AXuBGAiK34jmzkuMVytcvTwWUsryjTCgl96jJTT-6qyENAQpSjQ-Y-lEoR3mjbwGfBoBLxpPPJkgHOHn6PI9NdJ3HL7pwhc4A0JnStUHNMwFCOBXcY8J_tr82jAPSuUWns4qRWeXou9WZpRpRLKJFR1vD_Oumwh0Lqr8gYyx7pbH6oeGE5GVqmmm30F-3ixWN279vxRlo9doixpgWQB19zRaHxu4MJCwhtTzwjmw3zcZTfgIQekA2LmxunMJLbbTWAp74fDJaGIwA9QMH",
     quote: "새 나무를 베는 것은 수천 년을 견딘 숲의 수명을 훼손하는 일입니다. 저는 허물어져 가는 한옥과 낡은 기왓장을 받치던 백 년 묵은 느티나무와 참나무 고재를 기다려 비로소 면을 다듬어 냅니다.",
     paragraphs: [
@@ -40,8 +40,8 @@ const MAKERS_DATABASE: Record<string, MakerDetail> = {
   },
   sumin: {
     title: "섬유예술가 박수민",
-    badge: "Textiles",
-    subtitle: "Organic Fibers & Botanical Stains",
+    badge: "섬유예술",
+    subtitle: "유기농 원사와 식물성 천연 염색",
     imageUrl: "https://lh3.googleusercontent.com/aida-public/AB6AXuC6qZM7OsZbs9iDJP4SP9uU8PdaMWalBPal6e5rREieq1SSyf94SyxrDmFANssEkYoENbAHExje2eLrPnkphA265SK66Q8US3d8wV0RrwN5QK8Y_DF9lOO-RoahdJ20BJSLl5n9OaqSZaLXbkU9L0DC67Gp9k5WACbRHt4FEP1OevHbMcxlsaBOYRtP_kgiFHpz24HRsxLkdDwaIBPhSjf4rbz_HI3f4pWVnVe28MEyC3QNMcdPJUNZ4Tph-sMyl5SCM02KlKOmZ2Lw",
     quote: "한 가닥의 씨실이 가느다란 결을 가질 때, 우리는 하나의 옷감을 뛰어넘은 마음의 영토를 발견합니다.",
     paragraphs: [
@@ -63,8 +63,8 @@ interface JournalDetail {
 const JOURNAL_DATABASE: Record<string, JournalDetail> = {
   "1": {
     title: "흙의 호흡, 옹기가 품은 계절들",
-    badge: "VOLUME 1. CLAY HOME",
-    date: "May 12, 2026",
+    badge: "제1권. 흙이 품은 공간",
+    date: "2026년 5월 12일",
     paragraphs: [
       "가을의 찬 서리가 채 가시기도 전, 우리는 구워진 옹기그릇이 뿜어내는 수증기 같은 따뜻한 흙의 습기를 사랑한다. 인위적으로 표면을 고르게 깎지 않아 미세한 공기 구멍을 가지고 있는 분청사기 유약의 특성과, 그것이 수십 번의 겨울을 보내며 발효되도록 보듬는 성스러운 항아리들의 이야기를 들여다본다.",
       "우리가 매일 마시는 차가 흙잔에 담길 때, 그 미세한 기공들은 물의 무거움을 낮추고 찻잎 본연의 떫은 가시를 유화시킨다. 자연은 그 자체로 결점투성이인 동시에, 그렇기 때문에 다른 연약한 존재들을 품어 안을 수 있는 놀라운 완력의 성질을 가지고 있다.",
@@ -73,8 +73,8 @@ const JOURNAL_DATABASE: Record<string, JournalDetail> = {
   },
   "2": {
     title: "나무의 결 속에서 찾은 영속성",
-    badge: "VOLUME 2. SLOW WOOD",
-    date: "April 24, 2026",
+    badge: "제2권. 부드러운 목결",
+    date: "2026년 4월 24일",
     paragraphs: [
       "오래된 한옥의 대들보와 기둥으로 사용되었던 고재(古材)들은 단순히 자르고 깎는 무기물 나무가 아니다. 그들은 백 년의 비바람, 인간의 향기, 계절의 한파를 이미 나이테의 잔주름 속에 각인해 둔 훌륭한 역사서다. 이현 목수가 고재 원목 블록을 매만지며 깨닫는 목가적인 사색에 관한 수필.",
       "느티나무 나뭇결은 인위적으로 평평하게 편 시트지와 다르게 높낮이가 있다. 손가락 끝을 가져다 대면, 여름에 자란 무른 살과 겨울의 한파를 견딘 단단한 살의 이음새가 자잘한 계단처럼 나지막히 손끝에 전해진다.",
@@ -83,8 +83,8 @@ const JOURNAL_DATABASE: Record<string, JournalDetail> = {
   },
   "3": {
     title: "서두르지 않는 손길, 가느다란 직조의 실선",
-    badge: "VOLUME 3. WEAVING YARN",
-    date: "March 09, 2026",
+    badge: "제3권. 한 올의 직조",
+    date: "2026년 3월 9일",
     paragraphs: [
       "씨실과 날실이 하나로 모여 마침내 하나의 밀도 높은 면을 구성하기까지는 무수히 정직한 손가락의 마디질이 선행되어야만 한다. 박수민의 베틀 앞에 있으면, 온 세상의 소음은 음소거되고 규칙적인 나무 북의 '착, 착' 비벼지는 소리만이 온 밤을 지탱한다. 손가락 끝으로 고독과 질감을 짜내는 타미스트리의 예술.",
       "염색물을 들여 마당 가느다란 대나무 줄에 널어놓은 무지의 베이지 실타래들이 바람에 물결칠 때 가을의 낙엽 냄새가 물씬 번진다. 치자 열매의 붉은 노랑, 생쑥의 회색 섞인 올리브, 홍찻잎의 잔잔한 회갈색.",
@@ -428,7 +428,7 @@ function initCartEvent() {
   const cartBtn = document.getElementById("cart-btn");
   if (cartBtn) {
     cartBtn.addEventListener("click", () => {
-      alert("한정수량 '시간의 결 컬렉션' 장바구니에 찻판 1세트가 담겨있습니다. 결제는 장인 수제 포장 및 편지 보정 관계로 atelier 오프라인 수령 시에 일체의 카드/현금 가용 가능합니다.");
+      alert("한정수량 '시간의 결 컬렉션' 장바구니에 찻판 1세트가 담겨있습니다. 결제는 장인 수제 포장 및 편지 보정 관계로 아틀리에 오프라인 수령 시에 일체의 카드/현금 가용 가능합니다.");
     });
   }
 
